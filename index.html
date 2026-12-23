@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venkata Guru Sai Portfolio</title>
+<meta name="description" content="Portfolio of Aligineedi Venkata Guru Sai, a final-year Computer Science student building full-stack and Python applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/extras.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="mono" aria-hidden="true">GS</span><span>Guru Sai</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#journey">Journey</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+    <div class="theme-switch" role="group" aria-label="Color theme">
+      <button type="button" data-theme-choice="midnight" aria-pressed="true" aria-label="Midnight theme" title="Midnight" style="--sw:#ffb347"></button>
+      <button type="button" data-theme-choice="aurora" aria-pressed="false" aria-label="Aurora theme" title="Aurora" style="--sw:#7cf0c5"></button>
+      <button type="button" data-theme-choice="ember" aria-pressed="false" aria-label="Ember theme" title="Ember" style="--sw:#ffd166"></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero" id="hero">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="status fx d0">Open to entry-level software roles</p>
+        <h1 aria-label="Aligineedi Venkata Guru Sai">
+          <span class="ln" aria-hidden="true"><span class="w" style="--i:0">Aligineedi</span></span>
+          <span class="ln" aria-hidden="true"><span class="w" style="--i:1">Venkata</span></span>
+          <span class="ln" aria-hidden="true"><span class="w grad" style="--i:2">Guru Sai</span></span>
+        </h1>
+        <p class="typed fx d1">I am a <span id="typed">Software Engineer (Fresher)</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lede fx d2">Final-year Computer Science student who builds full-stack and Python applications, from REST API integration to database design, and who wants to turn strong fundamentals into real-world software.</p>
+        <div class="cta fx d3">
+          <a class="btn primary" href="#projects">See my projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+          <a class="btn ghost" href="files/Sai_Resume.pdf" download>Download resume</a>
+        </div>
+        <div class="socials fx d3">
+          <a href="https://www.linkedin.com/in/venkata-gurusai-aligineedi-a11b493b0/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="mailto:saialiginidi@gmail.com" aria-label="Send an email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+          <span>Nadendla, Andhra Pradesh, India</span>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="frame" id="frame">
+          <img src="images/photo.jpg" width="900" height="900" alt="Portrait of Aligineedi Venkata Guru Sai in a dark blazer and white shirt, standing in an office">
+        </div>
+        <div class="badge b1">
+          <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c0 1 2.2 2.5 5 2.5s5-1.500 5-2.500v-4.500"/></svg></span>
+          <span>Final-year B.Tech CSE<small>Graduating 2027</small></span>
+        </div>
+        <div class="badge b2">
+          <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+          <span>Python · Java · C<small>Core languages</small></span>
+        </div>
+        <div class="badge b3">
+          <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg></span>
+          <span>CGPA 8.09<small>Tirumala Engineering College</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Technologies I work with">
+    <div class="ticker-track">
+      <ul>
+        <li>Python</li><li>Java</li><li>C</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>SQL</li><li>SQLite</li><li>AWS</li><li>Data Structures</li><li>Algorithms</li><li>OOP</li><li>DBMS</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li>Python</li><li>Java</li><li>C</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST APIs</li><li>SQL</li><li>SQLite</li><li>AWS</li><li>Data Structures</li><li>Algorithms</li><li>OOP</li><li>DBMS</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b data-to="8.09" data-dec="2">8.09</b><span>B.Tech CGPA</span></div>
+      <div class="stat"><b data-to="92" data-suffix="%">92%</b><span>Class XII</span></div>
+      <div class="stat"><b data-to="5">5</b><span>Certifications</span></div>
+      <div class="stat"><b data-to="2">2</b><span>Projects built</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">About me</p>
+        <h2 class="sec-title">Fundamentals first, then <em>real projects</em>.</h2>
+      </div>
+      <div class="about">
+        <div class="about-text">
+          <p>I am a <strong>final-year Computer Science and Engineering student</strong> with hands-on experience building full-stack and Python applications, including REST API integration, database design and CRUD-based systems.</p>
+          <p>My coursework covers <strong>data structures and algorithms, object-oriented programming and database management systems</strong>, along with operating systems and computer networks. I learn quickly, manage my time well, and enjoy working in a team.</p>
+          <p>I am looking for an entry-level software engineer role where I can apply my programming and problem-solving skills to real-world development.</p>
+        </div>
+        <div class="code-wrap">
+          <div class="code" id="code" role="img" aria-label="Developer details shown as a Python class">
+            <div class="code-bar"><i></i><i></i><i></i><span>developer.py</span></div>
+<pre aria-hidden="true"><span class="c"># developer details</span>
+<span class="k">class</span> <span class="n">Developer</span>:
+    name = <span class="s">"Aligineedi Venkata Guru Sai"</span>
+    role = <span class="s">"Software Engineer (Fresher)"</span>
+    degree = <span class="s">"B.Tech CSE, 2023 - 2027"</span>
+    cgpa = <span class="n">8.09</span>
+    languages = [<span class="s">"Python"</span>, <span class="s">"Java"</span>, <span class="s">"C"</span>]
+    web = [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>]
+    database = [<span class="s">"SQL"</span>, <span class="s">"SQLite"</span>]
+    cloud = <span class="s">"AWS fundamentals"</span>
+    looking_for = <span class="s">"entry-level software roles"</span></pre>
+          </div>
+        </div>
+      </div>
+      <div class="strengths">
+        <div class="strength spot">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+          <h3>Strong CS fundamentals</h3>
+          <p>Data structures, algorithms, OOP, DBMS, operating systems and networks.</p>
+        </div>
+        <div class="strength spot">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+          <h3>Builds working applications</h3>
+          <p>A web app on a live API and a Python system backed by a database.</p>
+        </div>
+        <div class="strength spot">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 010-8 5.5 5.5 0 0110.5 1.5A3.3 3.3 0 0117 18z"/></svg></span>
+          <h3>Cloud and AI exposure</h3>
+          <p>AWS developer fundamentals and an NPTEL course from IIT Madras on AI concepts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Skills</p>
+        <h2 class="sec-title">The <em>toolkit</em> I build with.</h2>
+      </div>
+      <div class="bento">
+        <div class="cell spot s3">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><h3>Programming languages</h3></div>
+          <div class="chips"><span class="chip big">Python</span><span class="chip big">Java</span><span class="chip big">C</span></div>
+        </div>
+        <div class="cell spot s3">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><h3>Web development</h3></div>
+          <div class="chips"><span class="chip big">HTML</span><span class="chip big">CSS</span><span class="chip big">JavaScript</span><span class="chip big">REST APIs</span></div>
+        </div>
+        <div class="cell spot s2">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><h3>Databases</h3></div>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">CRUD operations</span></div>
+        </div>
+        <div class="cell spot s2">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 010-8 5.5 5.5 0 0110.5 1.5A3.3 3.3 0 0117 18z"/></svg></span><h3>Cloud</h3></div>
+          <div class="chips"><span class="chip">AWS (Developer Fundamentals)</span></div>
+        </div>
+        <div class="cell spot s2">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></span><h3>Process and tools</h3></div>
+          <div class="chips"><span class="chip">SDLC</span><span class="chip">Debugging</span><span class="chip">Application testing</span></div>
+        </div>
+        <div class="cell spot s6">
+          <div class="cell-head"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3>Computer science core</h3></div>
+          <div class="chips"><span class="chip big">Data structures and algorithms</span><span class="chip big">Object-oriented programming</span><span class="chip big">DBMS</span><span class="chip big">Operating systems</span><span class="chip big">Computer networks</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Projects</p>
+        <h2 class="sec-title">Two things I <em>built</em> from scratch.</h2>
+        <p class="sec-intro">Personal projects that took an idea through design, logic, testing and fixes.</p>
+      </div>
+      <div class="projects">
+        <article class="project spot tilt">
+          <div class="art weather">
+            <svg viewBox="0 0 300 170" aria-hidden="true">
+              <g class="sun"><circle cx="105" cy="70" r="30" fill="#ffb347"/>
+                <g stroke="#ffb347" stroke-width="5" stroke-linecap="round"><path d="M105 22v12M105 106v12M57 70h12M141 70h12M71 36l8 8M131 96l8 8M71 104l8-8M131 44l8-8"/></g></g>
+              <g class="cloud"><path d="M118 132h98a27 27 0 000-54 40 40 0 00-76-8 31 31 0 00-22 62z" fill="#e9eefb"/><path d="M118 132h98a27 27 0 000-54" fill="none" stroke="#c8d3ec" stroke-width="3"/></g>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span class="tag">Web application</span><span class="meta">Apr 2025 – Jul 2025</span></div>
+            <div>
+              <h3>Weather Forecast Application</h3>
+              <p class="meta" style="margin-top:8px">Frontend developer · Personal project</p>
+            </div>
+            <ul>
+              <li>Responsive weather forecasting web app built with HTML, CSS and JavaScript.</li>
+              <li>Integrates a third-party weather API for live data.</li>
+              <li>City-based search that returns temperature, humidity, wind speed and weather conditions.</li>
+            </ul>
+            <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">REST API</span></div>
+          </div>
+        </article>
+        <article class="project spot tilt">
+          <div class="art library">
+            <svg viewBox="0 0 300 170" aria-hidden="true">
+              <g class="book"><rect x="70" y="112" width="160" height="30" rx="5" fill="#ff6f61"/><rect x="84" y="122" width="60" height="4" rx="2" fill="#fff" opacity=".55"/></g>
+              <g class="book"><rect x="84" y="78" width="140" height="30" rx="5" fill="#ffb347"/><rect x="98" y="88" width="50" height="4" rx="2" fill="#1b1205" opacity=".45"/></g>
+              <g class="book"><rect x="98" y="44" width="120" height="30" rx="5" fill="#6fe3d6"/><rect x="112" y="54" width="44" height="4" rx="2" fill="#0b2a27" opacity=".5"/></g>
+              <path d="M205 44v-16l7 6 7-6v16z" fill="#fff" opacity=".9"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span class="tag">Database application</span><span class="meta">Aug 2025 – Oct 2025</span></div>
+            <div>
+              <h3>Library Management System</h3>
+              <p class="meta" style="margin-top:8px">Python developer · Personal project</p>
+            </div>
+            <ul>
+              <li>Manages book records, issue and return operations in Python.</li>
+              <li>Calculates fines automatically for late returns.</li>
+              <li>Full create, read, update and delete support on an SQLite database, covering the end-to-end library workflow.</li>
+            </ul>
+            <div class="chips"><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">SQL</span><span class="chip">CRUD</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Education</p>
+        <h2 class="sec-title">My <em>academic</em> journey.</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl spot">
+          <div><span class="when">2023 – 2027</span><h3>B.Tech, Computer Science and Engineering</h3><p class="sub">Tirumala Engineering College</p></div>
+          <span class="score">8.09 CGPA</span>
+        </div>
+        <div class="tl spot">
+          <div><span class="when">2021 – 2023</span><h3>Class XII</h3><p class="sub">Narayana Junior College</p></div>
+          <span class="score">92%</span>
+        </div>
+        <div class="tl spot">
+          <div><span class="when">2016 – 2021</span><h3>Class X</h3><p class="sub">Zila Parishad High School</p></div>
+          <span class="score">8.5 GPA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Certifications</p>
+        <h2 class="sec-title">Always <em>learning</em> beyond the classroom.</h2>
+      </div>
+      <div class="certs">
+        <div class="cert spot"><span class="by">Infosys</span><p class="name">Programming Fundamentals (C, C++)</p><span class="date">June 2024</span></div>
+        <div class="cert spot"><span class="by">Coursera</span><p class="name">Database and Java Development (JDBC)</p><span class="date">August 2024</span></div>
+        <div class="cert spot"><span class="by">Coursera</span><p class="name">Full Stack Development</p><span class="date">January 2025</span></div>
+        <div class="cert spot"><span class="by">Udemy</span><p class="name">AI and Modern Tools (ChatGPT)</p><span class="date">January 2025</span></div>
+        <div class="cert spot"><span class="by">Infosys</span><p class="name">AWS Certified Developer – Preparation Course</p><span class="date">March 2025</span></div>
+      </div>
+      <div class="achievement">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg></span>
+        <div>
+          <h3>Introduction to Artificial Intelligence: Concepts and Techniques</h3>
+          <p>NPTEL, IIT Madras · October 2024. Covered foundational AI concepts and problem-solving techniques.</p>
+        </div>
+      </div>
+      <div class="mini">
+        <div>
+          <h3>Soft skills</h3>
+          <div class="chips"><span class="chip">Team collaboration</span><span class="chip">Time management</span><span class="chip">Leadership</span><span class="chip">Effective communication</span><span class="chip">Quick learner</span></div>
+        </div>
+        <div>
+          <h3>Languages I speak</h3>
+          <div class="chips"><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Telugu</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Journey</p>
+        <h2 class="sec-title">From school to <em>real projects</em>.</h2>
+        <p class="sec-intro">A timeline of my studies, certifications and projects, taken from my resume.</p>
+      </div>
+      <ol class="journey">
+        <li class="jcard spot"><span class="yr">2016 – 2021</span><h3>Class X</h3><p>Zila Parishad High School, GPA 8.5</p></li>
+        <li class="jcard spot"><span class="yr">2021 – 2023</span><h3>Class XII</h3><p>Narayana Junior College, 92%</p></li>
+        <li class="jcard spot"><span class="yr">2023</span><h3>B.Tech, Computer Science</h3><p>Started at Tirumala Engineering College</p></li>
+        <li class="jcard spot"><span class="yr">June 2024</span><h3>Programming Fundamentals</h3><p>C and C++ certification from Infosys</p></li>
+        <li class="jcard spot"><span class="yr">August 2024</span><h3>JDBC and Java</h3><p>Database and Java Development on Coursera</p></li>
+        <li class="jcard spot"><span class="yr">October 2024</span><h3>Introduction to AI</h3><p>NPTEL course from IIT Madras</p></li>
+        <li class="jcard spot"><span class="yr">January 2025</span><h3>Full Stack Development</h3><p>Certification on Coursera</p></li>
+        <li class="jcard spot"><span class="yr">January 2025</span><h3>AI and Modern Tools</h3><p>ChatGPT course on Udemy</p></li>
+        <li class="jcard spot"><span class="yr">March 2025</span><h3>AWS Developer</h3><p>Preparation course from Infosys</p></li>
+        <li class="jcard spot"><span class="yr">April – July 2025</span><h3>Weather Forecast App</h3><p>Responsive web app using a live weather API</p></li>
+        <li class="jcard spot"><span class="yr">August – October 2025</span><h3>Library Management System</h3><p>Python app with SQLite and full CRUD</p></li>
+        <li class="jcard spot"><span class="yr">Expected 2027</span><h3>B.Tech graduation</h3><p>Computer Science and Engineering</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2 class="sec-title">Let's build something <em>together</em>.</h2>
+      <p class="sec-intro">I am open to entry-level software engineer roles. Email is the quickest way to reach me.</p>
+      <a class="contact-link" href="mailto:saialiginidi@gmail.com">saialiginidi@gmail.com</a>
+      <div class="cta">
+        <button class="btn primary" type="button" id="copy-email">Copy email</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/venkata-gurusai-aligineedi-a11b493b0/" target="_blank" rel="noopener">LinkedIn profile</a>
+      </div>
+      <p class="copy-note" id="copy-note" role="status" aria-live="polite"></p>
+      <form class="cform" id="contact-form">
+        <label>Your name <input id="cf-name" name="name" required autocomplete="name"></label>
+        <label>Your email <input id="cf-email" type="email" name="email" required autocomplete="email"></label>
+        <label class="full">Message <textarea id="cf-msg" name="message" required></textarea></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p class="copy-note" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="where">Nadendla, Andhra Pradesh, India</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Aligineedi Venkata Guru Sai</span><a href="#top">Back to top</a></div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>

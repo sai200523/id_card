@@ -1,0 +1,65 @@
+/* Extra themes and components. Loaded after style.css. */
+
+/* Color themes. Midnight is the default in style.css. */
+:root[data-theme="aurora"] {
+  --bg: #061214;
+  --bg-2: #0a1a1d;
+  --card: #0f2327;
+  --amber: #7cf0c5;
+  --coral: #a78bfa;
+  --mint: #7cf0c5;
+  --on-amber: #04201a;
+}
+:root[data-theme="ember"] {
+  --bg: #120a09;
+  --bg-2: #1c110e;
+  --card: #23160f;
+  --amber: #ffd166;
+  --coral: #ef476f;
+  --mint: #ffb4a2;
+  --on-amber: #2a1a00;
+}
+
+/* Theme switcher in the header */
+.theme-switch { display: flex; gap: 8px; align-items: center; margin-left: 6px; }
+.theme-switch button { width: 28px; height: 28px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.25); background: var(--sw); cursor: pointer; padding: 0; transition: transform 0.2s ease, border-color 0.2s ease; }
+.theme-switch button:hover { transform: scale(1.12); }
+.theme-switch button[aria-pressed="true"] { border-color: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,0.15); }
+.theme-switch button:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+
+/* Journey cards */
+.journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.jcard { padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; border-top: 3px solid var(--amber); }
+.jcard:nth-child(3n+2) { border-top-color: var(--coral); }
+.jcard:nth-child(3n) { border-top-color: var(--mint); }
+.jcard .yr { font-family: var(--font-mono); font-size: 13px; color: var(--amber); font-variant-numeric: tabular-nums; }
+.jcard h3 { font-family: var(--font-body); font-size: 16.5px; font-weight: 700; letter-spacing: 0; }
+.jcard p { font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+
+/* Contact form (opens the visitor's email app; no server needed) */
+.cform { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 720px; }
+.cform label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+.cform .full { grid-column: 1 / -1; }
+.cform input, .cform textarea { font: 500 16px var(--font-body); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 13px 15px; width: 100%; }
+.cform input:focus, .cform textarea:focus { outline: none; border-color: var(--amber); box-shadow: 0 0 0 3px rgba(255,179,71,0.18); }
+.cform textarea { min-height: 120px; resize: vertical; }
+.cform .btn { justify-self: start; }
+.cform .copy-note { margin-top: 0; }
+
+/* Confetti pieces spawned on copy */
+.confetti { position: fixed; width: 9px; height: 14px; border-radius: 2px; pointer-events: none; z-index: 80; }
+
+/* Hero grid drifts with the cursor */
+.grid-bg { inset: -40px; transition: transform 0.4s ease-out; }
+
+@media (max-width: 960px) {
+  .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .journey, .cform { grid-template-columns: minmax(0, 1fr); }
+  .theme-switch { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .confetti { display: none; }
+  .grid-bg { transition: none; }
+}
